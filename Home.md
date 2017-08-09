@@ -9,7 +9,6 @@ This is the wiki of the Payment Apps Task Force, which is developing the [Paymen
 * Roy McElmurry (Facebook)
 * Andre Lyver, Jason Normore (Shopify)
 * Adam Roach (Mozilla)
-* Pascal Bazin (Gemalto)
 * Conor Hackett (Worldpay)
 * Ken Mealey, Ben Smith (Amex)
 * Rouslan Solomakhin (Google)
