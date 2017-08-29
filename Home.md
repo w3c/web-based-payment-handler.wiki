@@ -11,6 +11,7 @@ This is the wiki of the Payment Apps Task Force, which is developing the [Paymen
 * Tommy Thorsen (Opera)
 * Manash Bhattacharjee (Mastercard)
 * Matt de Ganon (Capital One)
+* Jinho Bang (Samsung)
 
 # Meetings
 The task force meets weekly on Tuesdays at 10am ET. [WebEx info](http://www.w3.org/2017/01/paymentapps-2017.ics)
