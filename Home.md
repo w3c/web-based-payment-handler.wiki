@@ -10,7 +10,7 @@ This is the wiki of the Payment Apps Task Force, which is developing the [Paymen
 * Frank Hoffman (Klarna)
 * Tommy Thorsen (Opera)
 * Manash Bhattacharjee (Mastercard)
-* Matt de Ganon (Capital One)
+* Matt de Ganon and Chris Marconi (Capital One)
 * Jinho Bang (Samsung)
 * Adam Roach (Mozilla)
 
