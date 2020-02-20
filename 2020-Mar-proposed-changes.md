@@ -1,0 +1,50 @@
+# 2020 March Proposed Changes
+
+Status: work-in-progress
+
+Below is a list of change proposals to discuss at the Web Payments Working Group's [March 2020 face-to-face meeting](https://github.com/w3c/webpayments/wiki/FTF-Mar2020).
+
+__TODO:__
+- Add a short summary for each proposal
+- Discuss the summaries over a meeting
+- Write more detailed explainers and link from this doc
+
+## Explicit installation / consent flow for payment handlers
+
+Should also include explicit "installation" of native payment handlers into browser
+
+## UX indication for explicit cross-origin context switch
+
+Context: [Payment Handler 2.0?][ph2]
+
+## hasenrolledinstrument event
+
+Clarify the interaction between payment handlers and the `canMakePayment()` and `hasEnrolledInstrument()` methods, including what happens in private browsing / incognito mode and new payment handlers.
+
+## Read-only storage access before show()
+
+Context: [Payment Handler 2.0?][ph2], [Payment Handler Privacy Threat Model][privacy-threat-model]
+
+## Mandatory user interaction with payment handler window
+
+Possibly only during skip-UI? Context: [Payment Handler Privacy Threat Model][privacy-threat-model]
+
+## Include WebAuthn invocation in flow
+
+Context: [Payment Handler 2.0?][ph2]
+
+## PH 2.0 e2e flow
+
+An overview of how all of the above would stitch together
+
+## Skip-the-sheet and Just-in-Time flows demystified
+
+Clarify current behavior and describe upcoming changes
+
+## Response to Mozilla concerns
+
+Context: https://github.com/mozilla/standards-positions/issues/23
+
+
+[ph2]: https://docs.google.com/document/d/11N2uAUOU3qOaPkv2HQSjSwiZ31rU0ODllzWu1BBYjts/edit#heading=h.6lhq5o195x8b
+[privacy-threat-model]: https://docs.google.com/document/d/1r02iJ01_yyXuB3YhBIuhgGiwOrQHJFUMyP2UsCJQYOM/edit?ts=5e304f6d#
