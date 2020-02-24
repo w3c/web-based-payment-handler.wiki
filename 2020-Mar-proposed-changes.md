@@ -20,10 +20,15 @@ Browsers should also require explicit user consent for native payment handlers.
 
 ## UX indication for explicit cross-origin context switch
 
-In the Chrome implementation of Payment Handler API, the browser displays the origin of the payment handler distributor in secure chrome at the top of a modal window. This proposal is for further browser notification that user is being asked to complete a payment. This might take multiple forms, such as:
+In the Chrome implementation of Payment Handler API, the browser displays the origin of the payment handler distributor in secure chrome at the top of a modal window. However, to reduce the risk of confusion, this proposal is for additional browser notification that user is being asked to complete a payment. This might take multiple forms, such as:
 
-* Displaying a notice to the user before opening the payment handler window, with an option to not show the notice again.
-* Displaying a notice prior to completing interaction with the payment handler, also with an option to not show the notice in the future.
+* Displaying a notice to the user before opening the payment handler window.
+* Displaying a notice prior to completing a transaction with the payment handler.
+
+However, we do not wish to create a cumbersome user experience, and so the UX should allow the user to reduce the frequency of notifications, such as:
+
+* An option not to see the notification on a given origin for this payment handler.
+* An option not to see the notification on any origin for this payment handler.
 
 Context: [Payment Handler 2.0?][ph2]
 
