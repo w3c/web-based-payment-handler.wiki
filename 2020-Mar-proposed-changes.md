@@ -59,6 +59,10 @@ TODO in explainer:
 Notes:
 * When done, update [blog post on canMakePayment and hasEnrolledInstrument](https://www.w3.org/blog/wpwg/2020/01/17/working-with-canmakepayment-and-hasenrolledinstrument/)
 
+## Payment handler browser context 3p by default
+
+Context: [Issue 351](https://github.com/w3c/payment-handler/issues/351); see [consensus view](https://github.com/w3c/payment-handler/issues/351#issuecomment-566642121)
+
 ## Read-only storage access before show()
 
 Context: [Payment Handler 2.0?][ph2], [Payment Handler Privacy Threat Model][privacy-threat-model]
