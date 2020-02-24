@@ -57,7 +57,7 @@ TODO in explainer:
 * Describe expected behavior in incognito mode.
 
 Notes:
-* When done, update [blog post on canMakePayments and hasEnrolledInstrument](https://www.w3.org/blog/wpwg/2020/01/17/working-with-canmakepayment-and-hasenrolledinstrument/)
+* When done, update [blog post on canMakePayment and hasEnrolledInstrument](https://www.w3.org/blog/wpwg/2020/01/17/working-with-canmakepayment-and-hasenrolledinstrument/)
 
 ## Read-only storage access before show()
 
