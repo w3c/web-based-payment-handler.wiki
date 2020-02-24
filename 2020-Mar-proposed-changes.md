@@ -11,7 +11,12 @@ __TODO:__
 
 ## Explicit installation / consent flow for payment handlers
 
-Should also include explicit "installation" of native payment handlers into browser
+The [Payment Handler API](https://w3c.github.io/payment-handler/) defines Web-based payment handlers through an extension to the service worker registration interface. It is a property of service workers that they can be installed without explicit user action. For privacy and security reasons, however, we do not want the full set of payment handler capabilities to be in operation prior to some form of explicit user consent. There may be multiple opportunities to secure user consent and at various times (e.g., installation, first use). Prior to securing user consent, browsers should not, for example:
+
+* Propagate events such as hasEnrolledInstrument
+* Enable ordinary "skip-the-sheet" functionality. Note: It may be possible to skip the sheet but insert a user consent step.
+
+Browsers should also require explicit user consent for native payment handlers.
 
 ## UX indication for explicit cross-origin context switch
 
