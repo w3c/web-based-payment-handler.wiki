@@ -18,6 +18,10 @@ The [Payment Handler API](https://w3c.github.io/payment-handler/) defines Web-ba
 
 Browsers should also require explicit user consent for native payment handlers.
 
+TODO:
+
+* Determine whether we also want to talk here about explicit consent to allow the payment handler to remember the user for transactions on other sites (e.g., implemented as [Storage Access API](https://webkit.org/blog/8124/introducing-storage-access-api/)).
+
 ## UX indication for explicit cross-origin context switch
 
 In the Chrome implementation of Payment Handler API, the browser displays the origin of the payment handler distributor in secure chrome at the top of a modal window. However, to reduce the risk of confusion, this proposal is for additional browser notification that user is being asked to complete a payment. This might take multiple forms, such as:
