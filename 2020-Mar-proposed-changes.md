@@ -30,6 +30,8 @@ However, we do not wish to create a cumbersome user experience, and so the UX sh
 * An option not to see the notification on a given origin for this payment handler.
 * An option not to see the notification on any origin for this payment handler.
 
+Ideally the browser would show similar UX for other cross-origin interaction such as single sign-on, share, or credentials exchange.
+
 Context: [Payment Handler 2.0?][ph2]
 
 ## canMakePayment and hasEnrolledInstrument
