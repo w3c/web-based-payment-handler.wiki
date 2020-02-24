@@ -22,9 +22,23 @@ Browsers should also require explicit user consent for native payment handlers.
 
 Context: [Payment Handler 2.0?][ph2]
 
-## hasEnrolledInstrument event
+## canMakePayment and hasEnrolledInstrument
 
-Clarify the interaction between payment handlers and the `canMakePayment()` and `hasEnrolledInstrument()` methods, including what happens in private browsing / incognito mode and new payment handlers.
+When using Payment Request API, merchants want some assurances about the nature of the user’s payment journey. The decision to use Payment Request for a given payment method might depend on answers to these questions:
+
+* Does the user have access to a payment handler at all?
+* Does the user have a payment handler that is immediately ready for payment?
+
+A “yes” answer to the second question is useful when the merchant wants the greatest assurance of minimal friction for the user to complete the payment.
+
+However, in some cases, the merchant might prefer a particular payment method and accept more friction —the user might have to sign up for an account or adding an instrument to the payment handler before completing payment. A “yes” to the first question is useful for this case.
+
+Payment Request includes two methods corresponding to the two questions: canMakePayment and hasEnrolledInstrument. 
+
+TODO: 
+
+* Describe events in terms of lifecycle / state machine model
+* Describe expected behavior in incognito mode. (Or perhaps the lifecycle description should be expanded to include private browsing, first time v. second usage, etc.)
 
 Notes:
 * May require update to [blog post on events](https://www.w3.org/blog/wpwg/2020/01/17/working-with-canmakepayment-and-hasenrolledinstrument/)
