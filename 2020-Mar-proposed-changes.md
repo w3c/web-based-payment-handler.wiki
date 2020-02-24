@@ -22,7 +22,7 @@ Browsers should also require explicit user consent for native payment handlers.
 
 Context: [Payment Handler 2.0?][ph2]
 
-## hasenrolledinstrument event
+## hasEnrolledInstrument event
 
 Clarify the interaction between payment handlers and the `canMakePayment()` and `hasEnrolledInstrument()` methods, including what happens in private browsing / incognito mode and new payment handlers.
 
