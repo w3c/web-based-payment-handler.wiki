@@ -21,6 +21,9 @@ Context: [Payment Handler 2.0?][ph2]
 
 Clarify the interaction between payment handlers and the `canMakePayment()` and `hasEnrolledInstrument()` methods, including what happens in private browsing / incognito mode and new payment handlers.
 
+Notes:
+* May require update to [blog post on events](https://www.w3.org/blog/wpwg/2020/01/17/working-with-canmakepayment-and-hasenrolledinstrument/)
+
 ## Read-only storage access before show()
 
 Context: [Payment Handler 2.0?][ph2], [Payment Handler Privacy Threat Model][privacy-threat-model]
