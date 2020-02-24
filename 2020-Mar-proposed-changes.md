@@ -55,7 +55,7 @@ Possibly only during skip-UI? Context: [Payment Handler Privacy Threat Model][pr
 
 Context: [Payment Handler 2.0?][ph2]
 
-Ian: I don't think we need this section because I do not think our discussion about payments use cases for Web Authentication has pointed to a need for any new payment handler functionality. 
+Ian: Adrian needs to say more about what would change in payment handlers (as opposed to new functionality in Web Authentication to support use cases like iframes from other origins). 
 
 ## PH 2.0 e2e flow
 
