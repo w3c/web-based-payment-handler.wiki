@@ -35,10 +35,10 @@ However, in some cases, the merchant might prefer a particular payment method an
 
 Payment Request includes two methods corresponding to the two questions: canMakePayment and hasEnrolledInstrument. 
 
-TODO: 
+TODO in explainer:
 
 * Describe events in terms of lifecycle / state machine model
-* Describe expected behavior in incognito mode. (Or perhaps the lifecycle description should be expanded to include private browsing, first time v. second usage, etc.)
+* Describe expected behavior in incognito mode.
 
 Notes:
 * May require update to [blog post on events](https://www.w3.org/blog/wpwg/2020/01/17/working-with-canmakepayment-and-hasenrolledinstrument/)
