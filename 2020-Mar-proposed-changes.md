@@ -65,7 +65,7 @@ An overview of how all of the above would stitch together
 
 Clarify current behavior and describe upcoming changes
 
-## Response to Mozilla concerns
+## Mozilla concerns
 
 Context: https://github.com/mozilla/standards-positions/issues/23
 
