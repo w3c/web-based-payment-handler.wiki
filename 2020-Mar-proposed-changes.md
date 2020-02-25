@@ -107,7 +107,7 @@ Ian: Adrian needs to say more about what would change in payment handlers (as op
 
 An overview of how all of the above would stitch together
 
-## Mozilla concerns
+## Architectural concerns
 
 Context: 
 
