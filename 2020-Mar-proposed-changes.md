@@ -109,7 +109,10 @@ An overview of how all of the above would stitch together
 
 ## Mozilla concerns
 
-Context: https://github.com/mozilla/standards-positions/issues/23
+Context: 
+
+* [Mozilla standards position](https://github.com/mozilla/standards-positions/issues/23)
+* [W3C TAG review](https://github.com/w3ctag/design-reviews/issues/231)
 
 [ph2]: https://docs.google.com/document/d/11N2uAUOU3qOaPkv2HQSjSwiZ31rU0ODllzWu1BBYjts/edit#heading=h.6lhq5o195x8b
 [privacy-threat-model]: https://docs.google.com/document/d/1r02iJ01_yyXuB3YhBIuhgGiwOrQHJFUMyP2UsCJQYOM/edit?ts=5e304f6d#
