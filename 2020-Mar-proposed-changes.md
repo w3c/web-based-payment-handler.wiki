@@ -61,7 +61,7 @@ Notes:
 
 By design, payment handlers enable users to share stored information from one (payment handler) origin with others (merchants or their PSPs). However, most browsers are moving in the direction of limiting cross-origin sharing of stored information (whether cookies, indexDB, or other storage mechanisms). See, for example, [WebKit ITS 2.1](https://webkit.org/blog/8613/intelligent-tracking-prevention-2-1/).
 
-In Chrome's current implementation of Payment Handler API, when a payment handler opens a new browsing context (modal window) it has first-party storage access. After discussion with browser makers (see issue 351](https://github.com/w3c/payment-handler/issues/351)), the [emerging consensus](https://github.com/w3c/payment-handler/issues/351#issuecomment-566642121) is for payment handlers to have third-party storage access by default. However, the payment handler may request user consent to open in a first-party context (e.g., via the Storage Access API).
+In Chrome's current implementation of Payment Handler API, when a payment handler opens a new browsing context (modal window) it has first-party storage access. After discussion with browser makers (see [issue 351](https://github.com/w3c/payment-handler/issues/351)), the [emerging consensus](https://github.com/w3c/payment-handler/issues/351#issuecomment-566642121) is for payment handlers to have third-party storage access by default. However, the payment handler may request user consent to open in a first-party context (e.g., via the Storage Access API).
 
 ## Read-only storage access before show()
 
