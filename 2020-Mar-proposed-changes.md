@@ -61,7 +61,10 @@ Notes:
 
 ## Payment handler browser context 3p by default
 
-Context: [Issue 351](https://github.com/w3c/payment-handler/issues/351); see [consensus view](https://github.com/w3c/payment-handler/issues/351#issuecomment-566642121)
+By design, payment handlers intend to enable users to share stored information across origins. However, most browsers are moving in the direction of limiting cross-origin sharing of stored information by implementing
+double-keyed partitioning, whatever the storage mechanism. See, for example, [WebKit ITS 2.1](https://webkit.org/blog/8613/intelligent-tracking-prevention-2-1/).
+
+In Chrome's current implementation of Payment Handler API, the payment handler can open a new browsing context (modal window) in a first-party context. After discussion with browser makers (see Issue 351](https://github.com/w3c/payment-handler/issues/351)), the [emerging consensus](https://github.com/w3c/payment-handler/issues/351#issuecomment-566642121) is instead for the browsing context have third-party access by default. However, the payment handler may request user consent to open in a first-party context (e.g., via the Storage Access API).
 
 ## Read-only storage access before show()
 
