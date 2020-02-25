@@ -24,7 +24,7 @@ TODO:
 
 * Determine whether we also want to talk here about explicit consent to allow the payment handler to remember the user for transactions on other sites (e.g., implemented as [Storage Access API](https://webkit.org/blog/8124/introducing-storage-access-api/)).
 
-## Mandatory user interaction with payment handler window
+### Mandatory user interaction with payment handler window
 
 Several implementation capabilities enable streamlined flows by eliminating user interaction, including:
 
