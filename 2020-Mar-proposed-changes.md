@@ -36,8 +36,6 @@ However, we do not wish to create a cumbersome user experience, and so the UX sh
 
 Ideally the browser would show similar UX for other cross-origin interaction such as single sign-on, share, or credentials exchange.
 
-Context: [Payment Handler 2.0?][ph2]
-
 ## canMakePayment and hasEnrolledInstrument
 
 When using Payment Request API, merchants want some assurances about the nature of the user’s payment journey. The decision to use Payment Request for a given payment method might depend on answers to these questions:
