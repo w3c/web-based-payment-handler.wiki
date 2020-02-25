@@ -75,7 +75,7 @@ Several implementation capabilities enable streamlined flows by eliminating user
 * Preferred payment handler behavior. Although this capability does not yet exist, we have discussed user configuration of a preferred payment handler that would enable the browser to launch it automatically when it can be used for a transaction.
 * Payment handlers can, but are not required, to open windows for user interaction.
 
-However, users should consent to these features (especially when used together). For example, if a payment handler is launched with "skip-the-sheet," the browser should ensure (at least on first usage) that the user has an opportunity to manually confirm a transaction, especially if the payment handler itself does not offer this to the user.
+However, users should at some point consent to these features (especially when used together). For example, if a payment handler is launched with "skip-the-sheet," the browser should ensure (at least on first usage) that the user has an opportunity to manually confirm a transaction, especially if the payment handler itself does not offer this to the user.
 
 TODO in the explainer:
 
