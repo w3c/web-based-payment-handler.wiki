@@ -9,7 +9,9 @@ __TODO:__
 - Discuss the summaries over a meeting
 - Write more detailed explainers and link from this doc. Note: More than one topic below might be covered by the same explainer.
 
-## Explicit installation / consent flow for payment handlers
+## User awareness and consent
+
+### Explicit installation / consent flow for payment handlers
 
 The [Payment Handler API](https://w3c.github.io/payment-handler/) defines Web-based payment handlers through an extension to the service worker registration interface. It is a property of service workers that they can be installed without explicit user action. For privacy and security reasons, however, we do not want the full set of payment handler capabilities to be in operation prior to some form of explicit user consent. There may be multiple opportunities to secure user consent and at various times (e.g., installation, first use). Prior to securing user consent, browsers should not, for example:
 
@@ -21,6 +23,20 @@ Browsers should also require explicit user consent for native payment handlers.
 TODO:
 
 * Determine whether we also want to talk here about explicit consent to allow the payment handler to remember the user for transactions on other sites (e.g., implemented as [Storage Access API](https://webkit.org/blog/8124/introducing-storage-access-api/)).
+
+## Mandatory user interaction with payment handler window
+
+Several implementation capabilities enable streamlined flows by eliminating user interaction, including:
+
+* Skip-the-sheet, where the browser launches a payment handler automatically.
+* Preferred payment handler behavior. Although this capability does not yet exist, we have discussed user configuration of a preferred payment handler that would enable the browser to launch it automatically when it can be used for a transaction.
+* Payment handlers can, but are not required, to open windows for user interaction.
+
+However, users should at some point consent to these features (especially when used together). For example, if a payment handler is launched with "skip-the-sheet," the browser should ensure (at least on first usage) that the user has an opportunity to manually confirm a transaction, especially if the payment handler itself does not offer this to the user.
+
+TODO in the explainer:
+
+* There may be multiple opportunities to request consent (e.g., on installation or first usage).
 
 ## UX indication for explicit cross-origin context switch
 
@@ -57,41 +73,21 @@ TODO in explainer:
 Notes:
 * When done, update [blog post on canMakePayment and hasEnrolledInstrument](https://www.w3.org/blog/wpwg/2020/01/17/working-with-canmakepayment-and-hasenrolledinstrument/)
 
-## Payment handler browser context 3p by default
+## Storage
+
+### Payment handler browser context 3p by default
 
 By design, payment handlers enable users to share stored information from one (payment handler) origin with others (merchants or their PSPs). However, most browsers are moving in the direction of limiting cross-origin sharing of stored information (whether cookies, indexDB, or other storage mechanisms). See, for example, [WebKit ITS 2.1](https://webkit.org/blog/8613/intelligent-tracking-prevention-2-1/).
 
 In Chrome's current implementation of Payment Handler API, when a payment handler opens a new browsing context (modal window) it has first-party storage access. After discussion with browser makers (see [issue 351](https://github.com/w3c/payment-handler/issues/351)), the [emerging consensus](https://github.com/w3c/payment-handler/issues/351#issuecomment-566642121) is for payment handlers to have third-party storage access by default. However, the payment handler may request user consent to open in a first-party context (e.g., via the Storage Access API).
 
-## Read-only storage access before show()
+### Read-only storage access before show()
 
 Context: [Payment Handler 2.0?][ph2], [Payment Handler Privacy Threat Model][privacy-threat-model]
 
-## Mandatory user interaction with payment handler window
+## Flows
 
-Several implementation capabilities enable streamlined flows by eliminating user interaction, including:
-
-* Skip-the-sheet, where the browser launches a payment handler automatically.
-* Preferred payment handler behavior. Although this capability does not yet exist, we have discussed user configuration of a preferred payment handler that would enable the browser to launch it automatically when it can be used for a transaction.
-* Payment handlers can, but are not required, to open windows for user interaction.
-
-However, users should at some point consent to these features (especially when used together). For example, if a payment handler is launched with "skip-the-sheet," the browser should ensure (at least on first usage) that the user has an opportunity to manually confirm a transaction, especially if the payment handler itself does not offer this to the user.
-
-TODO in the explainer:
-
-* There may be multiple opportunities to request consent (e.g., on installation or first usage).
-
-## Include WebAuthn invocation in flow
-
-Context: [Payment Handler 2.0?][ph2]
-
-Ian: Adrian needs to say more about what would change in payment handlers (as opposed to new functionality in Web Authentication to support use cases like iframes from other origins). 
-
-## PH 2.0 e2e flow
-
-An overview of how all of the above would stitch together
-
-## Skip-the-sheet and Just-in-Time flows demystified
+### Skip-the-sheet and Just-in-Time flows demystified
 
 Clarify current behavior and describe upcoming changes
 
@@ -101,10 +97,19 @@ Note:
 
 * See [August 2018 description](https://www.w3.org/blog/wpwg/2018/08/20/further-streamlining-the-payment-request-user-experience/)
 
+### Include WebAuthn invocation in flow
+
+Context: [Payment Handler 2.0?][ph2]
+
+Ian: Adrian needs to say more about what would change in payment handlers (as opposed to new functionality in Web Authentication to support use cases like iframes from other origins). 
+
+### PH 2.0 e2e flow
+
+An overview of how all of the above would stitch together
+
 ## Mozilla concerns
 
 Context: https://github.com/mozilla/standards-positions/issues/23
-
 
 [ph2]: https://docs.google.com/document/d/11N2uAUOU3qOaPkv2HQSjSwiZ31rU0ODllzWu1BBYjts/edit#heading=h.6lhq5o195x8b
 [privacy-threat-model]: https://docs.google.com/document/d/1r02iJ01_yyXuB3YhBIuhgGiwOrQHJFUMyP2UsCJQYOM/edit?ts=5e304f6d#
