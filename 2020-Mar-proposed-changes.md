@@ -7,7 +7,7 @@ Below is a list of change proposals to discuss at the Web Payments Working Group
 __TODO:__
 - Add a short summary for each proposal
 - Discuss the summaries over a meeting
-- Write more detailed explainers and link from this doc. Note: One explainer might be able to cover several of the topics below.
+- Write more detailed explainers and link from this doc. Note: More than one topic below might be covered by the same explainer.
 
 ## Explicit installation / consent flow for payment handlers
 
