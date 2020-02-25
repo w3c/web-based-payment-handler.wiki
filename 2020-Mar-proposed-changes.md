@@ -69,7 +69,17 @@ Context: [Payment Handler 2.0?][ph2], [Payment Handler Privacy Threat Model][pri
 
 ## Mandatory user interaction with payment handler window
 
-Possibly only during skip-UI? Context: [Payment Handler Privacy Threat Model][privacy-threat-model]
+Several implementation capabilities enable streamlined flows by eliminating user interaction, including:
+
+* Skip-the-sheet, where the browser launches a payment handler automatically.
+* Preferred payment handler behavior. Although this capability does not yet exist, we have discussed user configuration of a preferred payment handler that would enable the browser to launch it automatically when it can be used for a transaction.
+* Payment handlers can, but are not required, to open windows for user interaction.
+
+However, users should consent to these features (especially when used together). For example, if a payment handler is launched with "skip-the-sheet," the browser should ensure (at least on first usage) that the user has an opportunity to manually confirm a transaction, especially if the payment handler itself does not offer this to the user.
+
+TODO in the explainer:
+
+* There may be multiple opportunities to request consent (e.g., on installation or first usage).
 
 ## Include WebAuthn invocation in flow
 
