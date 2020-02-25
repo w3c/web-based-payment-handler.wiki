@@ -38,7 +38,7 @@ TODO in the explainer:
 
 * There may be multiple opportunities to request consent (e.g., on installation or first usage).
 
-## UX indication for explicit cross-origin context switch
+### UX indication for explicit cross-origin context switch
 
 In the Chrome implementation of Payment Handler API, the browser displays the origin of the payment handler distributor in secure chrome at the top of a modal window. However, to reduce the risk of confusion, this proposal is for additional browser notification that user is being asked to complete a payment. This might take multiple forms, such as:
 
@@ -52,7 +52,7 @@ However, we do not wish to create a cumbersome user experience, and so the UX sh
 
 Ideally the browser would show similar UX for other cross-origin interaction such as single sign-on, share, or credentials exchange.
 
-## canMakePayment and hasEnrolledInstrument
+### canMakePayment and hasEnrolledInstrument
 
 When using Payment Request API, merchants want some assurances about the nature of the user’s payment journey. The decision to use Payment Request for a given payment method might depend on answers to these questions:
 
