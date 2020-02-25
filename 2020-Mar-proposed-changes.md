@@ -85,6 +85,8 @@ An overview of how all of the above would stitch together
 
 Clarify current behavior and describe upcoming changes
 
+IJ: Propose the Chrome team writes this up since about Chrome behavior.
+
 Note:
 
 * See [August 2018 description](https://www.w3.org/blog/wpwg/2018/08/20/further-streamlining-the-payment-request-user-experience/)
