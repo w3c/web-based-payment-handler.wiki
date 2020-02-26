@@ -34,7 +34,7 @@ TODO:
 
 === Mandatory user interaction with payment handler window
 
-Several implementation capabilities enable streamlined flows by eliminating user interaction, including:
+Several implementation capabilities enable streamlined flows through automation, including:
 
 * Skip-the-sheet, where the browser launches a payment handler automatically.
 * Preferred payment handler behavior. Although this capability does not yet exist, we have discussed user configuration of a preferred payment handler that would enable the browser to launch it automatically when it can be used for a transaction.
