@@ -2,6 +2,7 @@
 :toc: macro
 :toc-title:
 :sectnums:
+:hide-uri-scheme:
 
 Below is a list of change proposals to discuss at the Web Payments Working Group's https://github.com/w3c/webpayments/wiki/FTF-Mar2020[March 2020 face-to-face meeting].
 
@@ -92,19 +93,25 @@ In Chrome's current implementation of Payment Handler API, when a payment handle
 
 === Read-only storage access before show()
 
-Context: https://docs.google.com/document/d/11N2uAUOU3qOaPkv2HQSjSwiZ31rU0ODllzWu1BBYjts/edit#heading=h.6lhq5o195x8b[Payment Handler 2.0?], https://docs.google.com/document/d/1r02iJ01_yyXuB3YhBIuhgGiwOrQHJFUMyP2UsCJQYOM/edit?ts=5e304f6d#[Payment Handler Privacy Threat Model]
+Owner: danyao
+
+The root enabler of the https://docs.google.com/document/d/1r02iJ01_yyXuB3YhBIuhgGiwOrQHJFUMyP2UsCJQYOM/edit?[tracking threat] exposed by `hasEnrolledInstrument` and `canMakePayment` is that a malicious payment handler can persist the browsing history either locally or to a backend when it is only supposed to answer a question about user’s enrollment state. In other words, the bug is that a WRITE operation is allowed when only READ access should be needed.
+
+Browsers can disallow network and write access to persistent storage when a payment handler has not yet been selected by the user to handle the current transaction. A well-behaving payment handler can persist user enrollment states when it is first installed or when it is first used for a payment. It can correctly respond to subsequent `hasEnrolledInstrument` or `canMakePayment` calls by reading its states.
+
+There is an open question on how to deal with native payment handlers. There are two possible approaches: (1) let it be, and rely on the user to use good judgement on which app they install (2) stop firing IS_READY_TO_PAY intent, and require the native app to register some data with the browser.
 
 == Flows
 
 === Skip-the-sheet and Just-in-Time flows demystified
 
-Clarify current behavior and describe upcoming changes
+Owner: danyao
 
-IJ: Propose the Chrome team writes this up since about Chrome behavior.
+Skip-the-sheet and just-in-time installation are two features shipped in Chrome that have proven to be popular among payment handler flows. However, Chrome's implementation has some not well defined edge cases (e.g. http://crbug.com/1055360, http://crbug.com/1054595, http://crbug.com/922683, http://crbug.com/922683, http://crbug.com/1040542, http://crbug.com/1032741) that can cause confusion for developers. It would be helpful to standardize these flows as part of https://w3c.github.io/payment-handler/[Payment Handler API] or https://w3c.github.io/payment-method-manifest/[Payment Method Manifest].
 
 Note:
 
-* See https://www.w3.org/blog/wpwg/2018/08/20/further-streamlining-the-payment-request-user-experience/[August 2018 description]
+* See https://www.w3.org/blog/wpwg/2018/08/20/further-streamlining-the-payment-request-user-experience/[August 2018 description]?
 
 === Include WebAuthn invocation in flow
 
