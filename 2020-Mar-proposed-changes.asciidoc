@@ -1,17 +1,21 @@
 = 2020 March Proposed Changes
-:toc:
+:toc: macro
+:toc-title:
 :sectnums:
-
-Status: work-in-progress
 
 Below is a list of change proposals to discuss at the Web Payments Working Group's https://github.com/w3c/webpayments/wiki/FTF-Mar2020[March 2020 face-to-face meeting].
 
+Status: work-in-progress
 
+TODO:
 
-.TODO:
 * Add a short summary for each proposal
 * Discuss the summaries over a meeting
 * Write more detailed explainers and link from this doc. Note: More than one topic below might be covered by the same explainer.
+
+---
+
+toc::[]
 
 == User awareness and consent
 
