@@ -115,9 +115,16 @@ Note:
 
 === Include WebAuthn invocation in flow
 
-Owner: Adrian. Has to do with combining authentication gesture with choosing payment handler gesture.
+Owner: Adrian. 
 
-Context: https://docs.google.com/document/d/11N2uAUOU3qOaPkv2HQSjSwiZ31rU0ODllzWu1BBYjts/edit#heading=h.6lhq5o195x8b[Payment Handler 2.0?]
+We would like to reduce the total number of user gestures required to complete a transaction at the same time as we increase our confidence that the user intends to make a payment. To that end, one idea is for a payment handler to register with the browser that it wants to do Web Authentication during its operations. The browser can integrate the authentication into the "sheet", for example as follows:
+
+* The "Ok" button is replaced by the "Authenticate" button
+* The sheet has language explaining what will happen when the user clicks the button
+* Clicking "Authenticate" does the following:
+   * Calls Web Authentication
+   * If successful, the browser launches the payment handler and feeds it the authentication assertion data.
+   * Thus, the payment handler does not need to re-authenticate.
 
 === PH 2.0 e2e flow
 
