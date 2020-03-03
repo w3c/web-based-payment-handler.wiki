@@ -124,7 +124,7 @@ We would like to reduce the total number of user gestures required to complete a
 * Clicking "Authenticate" does the following:
    * Calls Web Authentication
    * If successful, the browser launches the payment handler and feeds it the authentication assertion data.
-   * Thus, the payment handler does not need to re-authenticate.
+   * Thus, the payment handler does not need to re-authenticate the user, eliminating one user gesture.
 
 === PH 2.0 e2e flow
 
