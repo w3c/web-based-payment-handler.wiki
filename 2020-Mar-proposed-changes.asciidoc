@@ -115,9 +115,9 @@ Note:
 
 === Include WebAuthn invocation in flow
 
-Context: https://docs.google.com/document/d/11N2uAUOU3qOaPkv2HQSjSwiZ31rU0ODllzWu1BBYjts/edit#heading=h.6lhq5o195x8b[Payment Handler 2.0?]
+Owner: Adrian. Has to do with combining authentication gesture with choosing payment handler gesture.
 
-Ian: Adrian needs to say more about what would change in payment handlers (as opposed to new functionality in Web Authentication to support use cases like iframes from other origins). 
+Context: https://docs.google.com/document/d/11N2uAUOU3qOaPkv2HQSjSwiZ31rU0ODllzWu1BBYjts/edit#heading=h.6lhq5o195x8b[Payment Handler 2.0?]
 
 === PH 2.0 e2e flow
 
