@@ -89,13 +89,13 @@ Notes:
 
 By design, payment handlers enable users to share stored information from one (payment handler) origin with others (merchants or their PSPs). However, most browsers are moving in the direction of limiting cross-origin sharing of stored information (whether cookies, IndexedDB, or other storage mechanisms). See, for example, https://webkit.org/blog/8613/intelligent-tracking-prevention-2-1/[WebKit ITS 2.1].
 
-In Chrome's current implementation of Payment Handler API, when a payment handler opens a new browsing context (modal window) it has first-party storage access. After discussion with browser makers (see https://github.com/w3c/payment-handler/issues/351[issue 351]), the https://github.com/w3c/payment-handler/issues/351#issuecomment-566642121[emerging consensus] is for payment handlers to have third-party storage access by default. However, the payment handler may request user consent to open in a first-party context (e.g., via the Storage Access API).
+In Chrome's current implementation of Payment Handler API, when a payment handler opens a new browsing context (modal window) it has first-party storage access. After discussion with browser makers (see https://github.com/w3c/payment-handler/issues/351[issue 351]), the https://github.com/w3c/payment-handler/issues/351#issuecomment-566642121[emerging consensus] is for payment handlers to have third-party storage access by default. However, the payment handler may request user consent to open in a first-party context (e.g., via the [Storage Access API](https://developer.mozilla.org/en-US/docs/Web/API/Storage_Access_API)).
 
 === Read-only storage access before show()
 
 Owner: danyao
 
-The root enabler of the https://docs.google.com/document/d/1r02iJ01_yyXuB3YhBIuhgGiwOrQHJFUMyP2UsCJQYOM/edit?[tracking threat] exposed by `hasEnrolledInstrument` and `canMakePayment` is that a malicious payment handler can persist the browsing history either locally or to a backend when it is only supposed to answer a question about user’s enrollment state. In other words, the bug is that a WRITE operation is allowed when only READ access should be needed.
+The root enabler of the https://docs.google.com/document/d/1r02iJ01_yyXuB3YhBIuhgGiwOrQHJFUMyP2UsCJQYOM/edit?[tracking threat] exposed by `hasEnrolledInstrument` and `canMakePayment` is that a malicious payment handler can persist the browsing history either locally or to a backend when it is only supposed to answer a question about user’s enrollment state. In other words, the bug is that a WRITE operation is allowed when READ access is all that is required.
 
 A possible mitigation strategy: until the user has selected a payment handler for a transaction, the browser disallows network and write access to persistent storage. A well-behaving payment handler can persist user enrollment states when it is first installed or when it is first used for a payment. It can correctly respond to subsequent `hasEnrolledInstrument` or `canMakePayment` calls by reading its states.
 
