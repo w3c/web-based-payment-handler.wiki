@@ -111,7 +111,7 @@ Skip-the-sheet and just-in-time installation are two features shipped in Chrome 
 
 Writeup:
 
-* Skip-the-sheet: bit.ly/PaymentRequestSkipTheSheet
+* Skip-the-sheet: https://bit.ly/PaymentRequestSkipTheSheet
 
 Note:
 
