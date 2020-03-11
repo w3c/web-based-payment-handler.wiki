@@ -16,7 +16,11 @@ Today, Chrome opens payment handler windows in a 1p context. The following propo
 * By default (and without prior consent), payment handlers will only have 3p access to storage.
 * Users can consent to granting 1P storage access to a payment handler (identified by its origin).
 
-## Forms of Consent
+## Comparison with other Web capabilities
+
+* While the implementation in Chrome today of payment handler windows does not fundamentally differ from the implementation of popup windows, Safari may be taking steps to make popups default to 3P context.
+
+## Consent
 
 Consent to grant 1P storage access may take a variety of forms. For example:
 
@@ -26,7 +30,7 @@ Consent to grant 1P storage access may take a variety of forms. For example:
 
 **Note**: For both (b) and (c), Chrome, Firefox and Safari developers all indicated desire to reuse the same prompting strategy as the respective Storage Access API implementations.
 
-## Revocation of Consent
+### Revocation of Consent
 
 * Users may explicitly revoke consent.
 * Browsers (at their discretion) may revoke consent after some period of inactivity with this payment handler.
@@ -35,7 +39,7 @@ Consent to grant 1P storage access may take a variety of forms. For example:
 
 ## For users
 
-* User may see more explicit prompts when a payment handler is installed and when they first use a payment handler. Browser vendors have discretion on the UX specifics. In general, we believe that if done right, the small friction of such "ceremony" is beneficial for establishing user trust.
+* User may see more explicit prompts when a payment handler is installed and when they first use a payment handler. Firefox shared from their Storage Access API implementation experience that over-prompting has real UX harm. So some browser heuristic to avoid prompting user on every {payee, payment-handler} pair is probably essential. In general, we believe that if done right, the small friction of such "ceremony" is beneficial for establishing user trust.
 
 ## For payment handler developers
 
@@ -45,6 +49,6 @@ Consent to grant 1P storage access may take a variety of forms. For example:
 ## For the Payment Handler API specification
 * Add a "request storage access" sub-step to the beginning of the open window algorithm to reference the request storage access algorithm.
 * Clarify the storage partition accessible by the payment handler based the result of the previous step.
-
+* The payment handler's Service Worker should probably be subjected to the same storage access restrictions as the visible payment handler window context. However, there are scenarios where the Service Worker is active without a visible web context (e.g. when hasEnrolledInstrument() is called or when a ServiceWorker chooses to handle show() without calling openWindow()). This needs a bit more thought to flesh out the details.
 
 
