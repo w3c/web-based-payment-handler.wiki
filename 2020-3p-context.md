@@ -9,7 +9,7 @@ However, as was pointed out by Pete Snyder in [payment handler issue 351](https:
 <p>Updating the spec so that open window doesn't create a top-level-context, but a 3p context, would solve this problem, and would be inline with the privacy protections being pursued by partitioning storage, Storage Access API, etc.
 </blockquote>
 
-The following proposal follows discussion on the issue 351 thread.
+Today, Chrome opens payment handler windows in a 1p context. The following proposal changes that behavior.
 
 # Proposal
 
@@ -30,3 +30,21 @@ Consent to grant 1P storage access may take a variety of forms. For example:
 
 * Users may explicitly revoke consent.
 * Browsers (at their discretion) may revoke consent after some period of inactivity with this payment handler.
+
+# Implications
+
+## For users
+
+* User may see more explicit prompts when a payment handler is installed and when they first use a payment handler. Browser vendors have discretion on the UX specifics. In general, we believe that if done right, the small friction of such "ceremony" is beneficial for establishing user trust.
+
+## For payment handler developers
+
+* None. The browser will treat a PaymentRequestEvent.openWindow() call as an implicit request for storage access, so developers don't have to explicitly call document.requestStorageAccess().
+* Browsers will fine-tune the UX of payment handler installation and prompting strategy to ensure no unnecessary friction is added to legitimate payment handlers.
+
+## For the Payment Handler API specification
+* Add a "request storage access" sub-step to the beginning of the open window algorithm to reference the request storage access algorithm.
+* Clarify the storage partition accessible by the payment handler based the result of the previous step.
+
+
+
