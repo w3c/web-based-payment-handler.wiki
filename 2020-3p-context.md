@@ -16,7 +16,10 @@ Today, Chrome opens payment handler windows in a 1p context. The following propo
 * By default (and without prior consent), payment handlers will only have 3p access to storage.
 * Users can consent to granting 1P storage access to a payment handler (identified by its origin).
 
-**Note**: This summary captures the consensus view expressed on issue 351, but see that issue for all of the details.
+**Notes**: 
+
+* This summary captures the consensus view around 3p storage by default expressed on issue 351, but see that issue for all of the details.
+* The Web Payments Working Group is also looking at other privacy topics not addressed in this proposal.
 
 ## Consent
 
