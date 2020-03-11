@@ -18,10 +18,6 @@ Today, Chrome opens payment handler windows in a 1p context. The following propo
 
 **Note**: This summary captures the consensus view expressed on issue 351, but see that issue for all of the details.
 
-## Comparison with other Web capabilities
-
-* While the implementation in Chrome today of payment handler windows does not fundamentally differ from the implementation of popup windows, Safari may be taking steps to make popups default to 3P context.
-
 ## Consent
 
 Consent to grant 1P storage access may take a variety of forms. For example:
@@ -58,4 +54,9 @@ Consent to grant 1P storage access may take a variety of forms. For example:
 * Clarify the storage partition accessible by the payment handler based the result of the previous step.
 * The payment handler's Service Worker should probably be subjected to the same storage access restrictions as the visible payment handler window context. However, there are scenarios where the Service Worker is active without a visible web context (e.g. when hasEnrolledInstrument() is called or when a ServiceWorker chooses to handle show() without calling openWindow()). This needs a bit more thought to flesh out the details.
 * Discuss opting out of prompts regarding access to 1p storage. Maybe we can add an optional disableRequestStorageAccess argument to openWindow().
+
+
+# Comparison with other Web capabilities
+
+* While the implementation in Chrome today of payment handler windows does not fundamentally differ from the implementation of popup windows, Safari may be taking steps to make popups default to 3P context.
 
