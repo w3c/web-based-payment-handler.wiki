@@ -16,6 +16,8 @@ Today, Chrome opens payment handler windows in a 1p context. The following propo
 * By default (and without prior consent), payment handlers will only have 3p access to storage.
 * Users can consent to granting 1P storage access to a payment handler (identified by its origin).
 
+**Note**: This summary captures the consensus view expressed on issue 351, but see that issue for all of the details.
+
 ## Comparison with other Web capabilities
 
 * While the implementation in Chrome today of payment handler windows does not fundamentally differ from the implementation of popup windows, Safari may be taking steps to make popups default to 3P context.
@@ -40,15 +42,17 @@ Consent to grant 1P storage access may take a variety of forms. For example:
 ## For users
 
 * User may see more explicit prompts when a payment handler is installed and when they first use a payment handler. Firefox shared from their Storage Access API implementation experience that over-prompting has real UX harm. So some browser heuristic to avoid prompting user on every {payee, payment-handler} pair is probably essential. In general, we believe that if done right, the small friction of such "ceremony" is beneficial for establishing user trust.
+* Browsers should also allow users to opt out of being prompted for 1p access.
 
 ## For payment handler developers
 
 * None. The browser will treat a PaymentRequestEvent.openWindow() call as an implicit request for storage access, so developers don't have to explicitly call document.requestStorageAccess().
 * Browsers will fine-tune the UX of payment handler installation and prompting strategy to ensure no unnecessary friction is added to legitimate payment handlers.
 
-## For the Payment Handler API specification
+# Changes to Payment Handler API
+
 * Add a "request storage access" sub-step to the beginning of the open window algorithm to reference the request storage access algorithm.
 * Clarify the storage partition accessible by the payment handler based the result of the previous step.
 * The payment handler's Service Worker should probably be subjected to the same storage access restrictions as the visible payment handler window context. However, there are scenarios where the Service Worker is active without a visible web context (e.g. when hasEnrolledInstrument() is called or when a ServiceWorker chooses to handle show() without calling openWindow()). This needs a bit more thought to flesh out the details.
-
+* Discuss opting out of prompts regarding access to 1p storage. Maybe we can add an optional disableRequestStorageAccess argument to openWindow().
 
