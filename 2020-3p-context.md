@@ -29,7 +29,7 @@ Consent to grant 1P storage access may take a variety of forms. For example:
 * (b) During first use of a payment handler: browser may prompt user to opt-in if no previous consent exists.
 * (c) Periodically, during payment handler invocation: browser has the discretion to re-prompt user to opt-in based on signals such as the time of last consent and activity with the payment handler.
 
-**Note**: For both (b) and (c), Chrome, Firefox and Safari developers all indicated desire to reuse the same prompting strategy as the respective Storage Access API implementations.
+**Note**: For both (b) and (c), Chrome, Firefox and Safari developers all indicated desire to reuse the same prompting strategy as the respective [Storage Access API](https://developer.mozilla.org/en-US/docs/Web/API/Storage_Access_API) implementations.
 
 ### Revocation of Consent
 
