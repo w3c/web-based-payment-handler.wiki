@@ -91,7 +91,7 @@ By design, payment handlers enable users to share stored information from one (p
 
 In Chrome's current implementation of Payment Handler API, when a payment handler opens a new browsing context (modal window) it has first-party storage access.
 
-We [propose](https://github.com/w3c/payment-handler/wiki/2020-3p-context) instead that payment handlers have third-party storage access by default, but they may request user consent to open in a first-party context.
+We https://github.com/w3c/payment-handler/wiki/2020-3p-context[propose] instead that payment handlers have third-party storage access by default, but they may request user consent to open in a first-party context.
 
 === Read-only storage access before show()
 
