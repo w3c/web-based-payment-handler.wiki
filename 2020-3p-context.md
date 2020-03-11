@@ -37,12 +37,15 @@ Consent to grant 1P storage access may take a variety of forms. For example:
 * Users may explicitly revoke consent.
 * Browsers (at their discretion) may revoke consent after some period of inactivity with this payment handler.
 
+### Opting out of Requests for Consent
+
+* Users should be able to opt out of being prompted for 1p access.
+
 # Implications
 
 ## For users
 
 * User may see more explicit prompts when a payment handler is installed and when they first use a payment handler. Firefox shared from their Storage Access API implementation experience that over-prompting has real UX harm. So some browser heuristic to avoid prompting user on every {payee, payment-handler} pair is probably essential. In general, we believe that if done right, the small friction of such "ceremony" is beneficial for establishing user trust.
-* Browsers should also allow users to opt out of being prompted for 1p access.
 
 ## For payment handler developers
 
