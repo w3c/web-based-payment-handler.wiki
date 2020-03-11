@@ -11,12 +11,12 @@ However, as was pointed out by Pete Snyder in [payment handler issue 351](https:
 
 The following proposal follows discussion on the issue 351 thread.
 
-== Proposal
+# Proposal
 
 * By default (and without prior consent), payment handlers will only have 3p access to storage.
 * Users can consent to granting 1P storage access to a payment handler (identified by its origin).
 
-== Forms of Consent
+## Forms of Consent
 
 Consent to grant 1P storage access may take a variety of forms. For example:
 
@@ -26,7 +26,7 @@ Consent to grant 1P storage access may take a variety of forms. For example:
 
 **Note**: For both (b) and (c), Chrome, Firefox and Safari developers all indicated desire to reuse the same prompting strategy as the respective Storage Access API implementations.
 
-== Revocation of Consent
+## Revocation of Consent
 
 * Users may explicitly revoke consent.
 * Browsers (at their discretion) may revoke consent after some period of inactivity with this payment handler.
