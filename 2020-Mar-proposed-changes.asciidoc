@@ -31,7 +31,7 @@ Prior to securing user consent, browsers should not, for example:
 
 Browsers should also require explicit user consent for native payment handlers.
 
-TODO:
+Notes for the proposal:
 
 * Determine whether we also want to talk here about explicit consent to allow the payment handler to remember the user for transactions on other sites (e.g., implemented as https://webkit.org/blog/8124/introducing-storage-access-api/[Storage Access API]).
 
@@ -45,7 +45,7 @@ Several implementation capabilities enable streamlined flows through automation,
 
 However, users should at some point consent to these features (especially when used together). For example, if a payment handler is launched with "skip-the-sheet," the browser should ensure (no later than first usage) that the user has an opportunity to manually confirm a transaction, especially if the payment handler itself does not offer this to the user.
 
-TODO in the explainer:
+Notes for the proposal:
 
 * There may be multiple opportunities to request consent (e.g., on installation or first usage).
 
@@ -76,7 +76,7 @@ However, in some cases, the merchant might prefer a particular payment method an
 
 Payment Request includes two methods corresponding to the two questions: `canMakePayment` and `hasEnrolledInstrument`.
 
-TODO in explainer:
+Notes for the proposal:
 
 * Describe events in terms of lifecycle / state machine model
 * Describe expected behavior in incognito mode.
@@ -84,6 +84,7 @@ TODO in explainer:
 Notes:
 
 * When done, add a link to the update from https://www.w3.org/blog/wpwg/2020/01/17/working-with-canmakepayment-and-hasenrolledinstrument/[blog post on canMakePayment and hasEnrolledInstrument]
+* When done add a link to the update from https://www.w3.org/blog/wpwg/2018/08/20/further-streamlining-the-payment-request-user-experience/[August 2018 description]
 
 == Storage
 
@@ -106,7 +107,6 @@ The root enabler of the https://docs.google.com/document/d/1r02iJ01_yyXuB3YhBIuh
 Notes for the proposal:
 
 * A possible mitigation strategy: until the user has selected a payment handler for a transaction, the browser disallows network and write access to persistent storage. A well-behaving payment handler can persist user enrollment states when it is first installed or when it is first used for a payment. It can correctly respond to subsequent `hasEnrolledInstrument` or `canMakePayment` calls by reading its states.
-
 * There is an open question on how to deal with native payment handlers. There are two possible approaches: (1) take no particular precautions and rely on the user to use good judgement on which app they install (2) stop firing IS_READY_TO_PAY intent, and require the native app to register some data with the browser.
 
 == Flows
@@ -119,9 +119,10 @@ Skip-the-sheet and just-in-time installation are two features shipped in Chrome 
 
 **Read the https://bit.ly/PaymentRequestSkipTheSheet[Skip the Sheet Proposal]**.
 
-Note:
+Notes:
 
-* See https://www.w3.org/blog/wpwg/2018/08/20/further-streamlining-the-payment-request-user-experience/[August 2018 description]?
+* When done, add a link to the update from https://www.w3.org/blog/wpwg/2020/01/17/working-with-canmakepayment-and-hasenrolledinstrument/[blog post on canMakePayment and hasEnrolledInstrument]
+* When done add a link to the update from https://www.w3.org/blog/wpwg/2018/08/20/further-streamlining-the-payment-request-user-experience/[August 2018 description]
 
 === Include WebAuthn invocation in flow
 
