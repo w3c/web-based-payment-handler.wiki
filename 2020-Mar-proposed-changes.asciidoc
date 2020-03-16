@@ -103,9 +103,11 @@ Owner: danyao
 
 The root enabler of the https://docs.google.com/document/d/1r02iJ01_yyXuB3YhBIuhgGiwOrQHJFUMyP2UsCJQYOM/edit?[tracking threat] exposed by `hasEnrolledInstrument` and `canMakePayment` is that a malicious payment handler can persist the browsing history either locally or to a backend when it is only supposed to answer a question about user’s enrollment state. In other words, the bug is that a WRITE operation is allowed when READ access is all that is required.
 
-A possible mitigation strategy: until the user has selected a payment handler for a transaction, the browser disallows network and write access to persistent storage. A well-behaving payment handler can persist user enrollment states when it is first installed or when it is first used for a payment. It can correctly respond to subsequent `hasEnrolledInstrument` or `canMakePayment` calls by reading its states.
+Notes for the proposal:
 
-There is an open question on how to deal with native payment handlers. There are two possible approaches: (1) take no particular precautions and rely on the user to use good judgement on which app they install (2) stop firing IS_READY_TO_PAY intent, and require the native app to register some data with the browser.
+* A possible mitigation strategy: until the user has selected a payment handler for a transaction, the browser disallows network and write access to persistent storage. A well-behaving payment handler can persist user enrollment states when it is first installed or when it is first used for a payment. It can correctly respond to subsequent `hasEnrolledInstrument` or `canMakePayment` calls by reading its states.
+
+* There is an open question on how to deal with native payment handlers. There are two possible approaches: (1) take no particular precautions and rely on the user to use good judgement on which app they install (2) stop firing IS_READY_TO_PAY intent, and require the native app to register some data with the browser.
 
 == Flows
 
