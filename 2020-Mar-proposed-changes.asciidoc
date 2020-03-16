@@ -140,6 +140,8 @@ We would like to reduce the total number of user gestures required to complete a
 
 === PH 2.0 e2e flow
 
+Likely owner: Ian
+
 An overview of how all of the above would stitch together
 
 == Architectural concerns
