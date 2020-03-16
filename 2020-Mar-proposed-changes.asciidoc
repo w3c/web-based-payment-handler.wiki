@@ -113,9 +113,7 @@ Owner: danyao
 
 Skip-the-sheet and just-in-time installation are two features shipped in Chrome that have proven to be popular among payment handler flows. However, some edge cases in Chrome's implementation are not well-defined (e.g. http://crbug.com/1055360, http://crbug.com/1054595, http://crbug.com/922683, http://crbug.com/922683, http://crbug.com/1040542, http://crbug.com/1032741), and these can cause confusion for developers. It would be helpful to standardize these flows as part of https://w3c.github.io/payment-handler/[Payment Handler API] or https://w3c.github.io/payment-method-manifest/[Payment Method Manifest].
 
-Writeup:
-
-* Skip-the-sheet: https://bit.ly/PaymentRequestSkipTheSheet
+**Read the https://bit.ly/PaymentRequestSkipTheSheet[Skip the Sheet Proposal]**.
 
 Note:
 
