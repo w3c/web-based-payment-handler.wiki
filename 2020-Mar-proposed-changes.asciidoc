@@ -74,7 +74,7 @@ A “yes” answer to the second question is useful when the merchant wants the 
 
 However, in some cases, the merchant might prefer a particular payment method and accept more friction —the user might have to sign up for an account or adding an instrument to the payment handler before completing payment. A “yes” to the first question is useful for this case.
 
-Payment Request includes two methods corresponding to the two questions: canMakePayment and hasEnrolledInstrument. 
+Payment Request includes two methods corresponding to the two questions: `canMakePayment` and `hasEnrolledInstrument`.
 
 TODO in explainer:
 
