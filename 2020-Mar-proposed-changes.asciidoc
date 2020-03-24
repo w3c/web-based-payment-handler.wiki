@@ -118,7 +118,7 @@ Notes:
 * When done, add a link to the update from https://www.w3.org/blog/wpwg/2020/01/17/working-with-canmakepayment-and-hasenrolledinstrument/[blog post on canMakePayment and hasEnrolledInstrument]
 * When done add a link to the update from https://www.w3.org/blog/wpwg/2018/08/20/further-streamlining-the-payment-request-user-experience/[August 2018 description]
 
-=== Include WebAuthn invocation in flow
+=== Combining Web Authentication and Payment Handler Initiation Gestures
 
 Owner: Adrian. 
 
