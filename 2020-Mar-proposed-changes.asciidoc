@@ -120,15 +120,14 @@ We would like to reduce the total number of user gestures required to complete a
 
 **Read the http://www.w3.org/2020/03/ahb-webauthn.pdf[Combining Web Authentication and Payment Handler Gestures Proposal]**
 
-=== PH 2.0 e2e flow
-
-Likely owner: Ian
-
-An overview of how all of the above would stitch together
-
 == Architectural concerns
 
 Context: 
 
 * https://github.com/mozilla/standards-positions/issues/23[Mozilla standards position]
 * https://github.com/w3ctag/design-reviews/issues/231[W3C TAG review]
+
+== Next Steps after WPWG Discussion
+
+* Updating proposals
+* Document end-to-end flows
