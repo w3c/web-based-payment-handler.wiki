@@ -76,7 +76,7 @@ However, in some cases, the merchant might prefer a particular payment method an
 
 Payment Request includes two methods corresponding to the two questions: `canMakePayment` and `hasEnrolledInstrument`.
 
-**Read the https://docs.google.com/document/d/1C_xH-6sJb9UedrvifsvqS_2k_We0IlPSfWFo8Kg54ps/edit#[Payment Handler Availability Clarified Proposal]**.
+**Read the https://www.w3.org/[Payment Handler Availability Clarified Proposal]** (LINK WILL BE UPDATED).
 
 Notes:
 
