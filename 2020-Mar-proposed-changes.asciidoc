@@ -122,15 +122,9 @@ Notes:
 
 Owner: Adrian. 
 
-We would like to reduce the total number of user gestures required to complete a transaction at the same time as we increase our confidence that the user intends to make a payment. To that end, one idea is for a payment handler to register with the browser that it wants to do Web Authentication during its operations. The browser can integrate the authentication into the "sheet", for example as follows:
+We would like to reduce the total number of user gestures required to complete a transaction at the same time as we increase our confidence that the user intends to make a payment. To that end, one idea is for a payment handler to register with the browser that it wants to do Web Authentication during its operations. This would allow the browser to combine two gestures --launch payment handler, initiate Web Authentication-- into a single gesture.
 
-* The "Ok" button is replaced by the same UI that is used to authenticate the user when WebAuthn is invoked (e.g. a fingerprint image)
-* The sheet has language explaining what will happen when the user clicks the button such as:
-"Confirm your fingerprint to pay $10 to Bob's Hardware"
-* Scanning the fingerprint (or providing whatever authenticator gesture is required) does the following:
-** Invokes WebAuthn using a standard challenge based on the payment detail and the credential registered by the payment handler.
-** If successful, the browser launches the payment handler and feeds it the authentication assertion data.
-** Thus, the payment handler does not need to re-authenticate the user, eliminating one user gesture.
+**Read the https://docs.google.com/presentation/d/1RKU8u_wJrrFtvTZySz-U3efkCvoc3C0CYnPPQngPgzg/edit?ts=5e7a16cf[Web Authentication and Payment Handler Optimization Proposal]**
 
 === PH 2.0 e2e flow
 
