@@ -129,5 +129,7 @@ Context:
 
 == Next Steps after WPWG Discussion
 
+To be fleshed out during WPWG virtual meeting.
+
 * Updating proposals
 * Document end-to-end flows
