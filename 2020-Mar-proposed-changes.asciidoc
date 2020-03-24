@@ -124,7 +124,7 @@ Owner: Adrian.
 
 We would like to reduce the total number of user gestures required to complete a transaction at the same time as we increase our confidence that the user intends to make a payment. To that end, one idea is for a payment handler to register with the browser that it wants to do Web Authentication during its operations. This would allow the browser to combine two gestures --launch payment handler, initiate Web Authentication-- into a single gesture.
 
-**Read the https://docs.google.com/presentation/d/1RKU8u_wJrrFtvTZySz-U3efkCvoc3C0CYnPPQngPgzg/edit?ts=5e7a16cf[Combining Web Authentication and Payment Handler Gestures Proposal]**
+**Read the http://www.w3.org/2020/03/ahb-webauthn.pdf[Combining Web Authentication and Payment Handler Gestures Proposal]**
 
 === PH 2.0 e2e flow
 
