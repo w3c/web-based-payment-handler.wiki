@@ -55,7 +55,7 @@ However, we do not wish to create a cumbersome user experience, and so the UX sh
 
 Ideally the browser would show similar UX for other cross-origin interaction such as single sign-on, share, or credentials exchange.
 
-**Read the https://docs.google.com/document/d/1i9ntZ1lEGyrzCAj1FnR9837u_rBU6vNoG0OZpiILKy0/edit#heading=h.6a92f2gfl9le[Cross Origin Awareness proposal]**
+**Read the https://docs.google.com/document/d/1i9ntZ1lEGyrzCAj1FnR9837u_rBU6vNoG0OZpiILKy0/edit[Cross Origin Awareness proposal]**
 
 === canMakePayment and hasEnrolledInstrument
 
