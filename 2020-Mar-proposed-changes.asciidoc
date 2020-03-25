@@ -25,7 +25,7 @@ Prior to securing user consent, browsers should not, for example:
 
 Browsers should also require explicit user consent for native payment handlers.
 
-**Read the https://docs.google.com/document/d/1nd-zwf4YHxYsNjw5e2wfc4OTa6f-UCmjBxN0cwqr638/edit#heading=h.6a92f2gfl9le[Explicit Consent for Payment Handler proposal]**
+**Read the https://docs.google.com/document/d/1nd-zwf4YHxYsNjw5e2wfc4OTa6f-UCmjBxN0cwqr638/edit[Explicit Consent for Payment Handler proposal]**
 
 === Mandatory user interaction with payment handler window
 
