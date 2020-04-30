@@ -6,7 +6,10 @@
 
 Below is a list of change proposals to discuss at the Web Payments Working Group's https://github.com/w3c/webpayments/wiki/FTF-Mar2020[March 2020 face-to-face meeting]. These proposals derive from a https://w3c.github.io/webpayments/proposals/privacy-threat-model.html[Payment Handler Privacy Threat Model] analysis.
 
-Status: explainers ready for review
+Status:
+
+- Mar 30 presentation(https://docs.google.com/presentation/d/1hWUKPWYhNFO7UuQ59ETHdSvU5dOz06GGXt_AubQZ_P4/edit#slide=id.p)
+- [Apr 30 status update](https://lists.w3.org/Archives/Public/public-payments-wg/2020Apr/0031.html)
 
 ---
 
