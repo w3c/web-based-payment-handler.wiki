@@ -8,7 +8,7 @@ Below is a list of change proposals to discuss at the Web Payments Working Group
 
 Status:
 
-* [Apr 30 update](https://lists.w3.org/Archives/Public/public-payments-wg/2020Apr/0031.html)
+* https://lists.w3.org/Archives/Public/public-payments-wg/2020Apr/0031.html[[Apr 30 update]
 * [Mar 30 presentation](https://docs.google.com/presentation/d/1hWUKPWYhNFO7UuQ59ETHdSvU5dOz06GGXt_AubQZ_P4/edit#slide=id.p[Mar 30 presentation)
 
 ---
